@@ -1,0 +1,76 @@
+/* =====================================================
+   10. HEADER DAN KONTEN DASHBOARD
+   ===================================================== */
+
+.main-area {
+    min-width: 0;
+    padding: 0 34px 40px;
+}
+
+.app-top {
+    height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.crumb {
+    font-size: 10px;
+    color: #95a39d;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.app-top h1 {
+    font: 600 23px Manrope;
+    margin: 3px 0;
+}
+
+/* Profil pengguna */
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 11px;
+}
+
+.avatar {
+    width: 31px;
+    height: 31px;
+    border-radius: 50%;
+    background: #dcefe7;
+    color: var(--green);
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+}
+
+.content {
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+/* Bagian sambutan dashboard */
+
+.welcome {
+    background: var(--green);
+    border-radius: 17px;
+    padding: 27px 30px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 12px 0 22px;
+}
+
+.welcome h2 {
+    font: 600 24px Manrope;
+    margin: 0 0 7px;
+}
+
+.welcome p {
+    font-size: 11px;
+    color: #c4ded5;
+    margin: 0;
+}

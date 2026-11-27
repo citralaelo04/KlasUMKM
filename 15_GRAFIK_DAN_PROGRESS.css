@@ -1,0 +1,62 @@
+/* =====================================================
+   15. GRAFIK DAN PROGRESS
+   ===================================================== */
+
+.progress {
+    height: 7px;
+    background: #edf1ed;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 8px 0;
+}
+
+.progress span {
+    display: block;
+    height: 100%;
+    background: var(--green2);
+    border-radius: 10px;
+}
+
+/* Baris grafik */
+
+.bar-row {
+    display: grid;
+    grid-template-columns: 100px 1fr 38px;
+    gap: 10px;
+    align-items: center;
+    margin: 13px 0;
+    font-size: 11px;
+}
+
+.bar {
+    height: 8px;
+    background: #edf1ed;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.bar i {
+    height: 100%;
+    display: block;
+    background: #0b7966;
+    border-radius: 10px;
+}
+
+/* Matriks klasifikasi */
+
+.matrix {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 10px;
+}
+
+.matrix th,
+.matrix td {
+    padding: 11px;
+    border: 1px solid #e5ebe6;
+    text-align: center;
+}
+
+.matrix td:nth-child(2) {
+    background: #e5f4ee;
+}

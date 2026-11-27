@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#064b40">
+  <title>Beranda | KlasUMKM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="01_PENGATURAN_DASAR_WEBSITE.css">
+  <link rel="stylesheet" href="15_GRAFIK_DAN_PROGRESS.css">
+  <link rel="stylesheet" href="13_TAMPILAN_HASIL_KLASIFIKASI.css">
+  <link rel="stylesheet" href="16_PESAN_KOSONG_DAN_NOTIFIKASI.css">
+  <link rel="stylesheet" href="09_DASHBOARD_APLIKASI.css">
+  <link rel="stylesheet" href="07_HALAMAN_LOGIN_DAN_REGISTER.css">
+  <link rel="stylesheet" href="05_BAGIAN_FITUR_DAN_KATEGORI_UMKM.css">
+  <link rel="stylesheet" href="11_KARTU_STATISTIK_DASHBOARD.css">
+  <link rel="stylesheet" href="12_KARTU_KONTEN_DAN_FORM_KLASIFIKASI.css">
+  <link rel="stylesheet" href="18_RESPONSIVE_HP_MOBILE.css">
+  <link rel="stylesheet" href="04_CONTAINER_DAN_HALAMAN_BERANDA.css">
+  <link rel="stylesheet" href="02_LOGO_WEBSITE.css">
+  <link rel="stylesheet" href="08_FORM_INPUT_DAN_KOLOM_DATA.css">
+  <link rel="stylesheet" href="14_TABEL_DATA_DAN_PENCARIAN.css">
+  <link rel="stylesheet" href="06_BAGIAN_AJAKAN_DAN_FOOTER.css">
+  <link rel="stylesheet" href="19_Tampilan_Tautan_Lupa_Password.css">
+  <link rel="stylesheet" href="17_RESPONSIVE_TABLET.css">
+  <link rel="stylesheet" href="10_HEADER_DAN_KONTEN_DASHBOARD.css">
+  <link rel="stylesheet" href="03_NAVIGASI_DAN_TOMBOL.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html">KlasUMKM</a>
+  <nav class="navlinks">
+    <a href="index.html">Beranda</a>
+    <a href="#kategori">Kategori UMKM</a>
+    <a href="#cara-kerja">Cara Kerja</a>
+    <a class="btn btn-primary btn-sm" href="pages/login.html">Login</a>
+  </nav>
+</header>
+<main>
+  <section class="container hero">
+    <div>
+      <div class="eyebrow">Sistem klasifikasi usaha UMKM</div>
+      <h1>Kenali kategori usaha UMKM dari karakteristiknya</h1>
+      <p>Isi jenis produk, bidang usaha, jumlah tenaga kerja, modal usaha, dan kegiatan utama. Sistem membantu menentukan kategorinya beserta alasan di balik keputusan.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="pages/register.html">Mulai Klasifikasi →</a>
+        <a class="btn btn-outline" href="#kategori">Lihat Kategori</a>
+      </div>
+    </div>
+    <div class="hero-panel">
+      <div class="panel-top"><span>Contoh hasil klasifikasi</span><span>● Aktif</span></div>
+      <div class="category-highlight"><span>Kategori terdeteksi</span><h3>Kuliner</h3><small>Contoh hasil klasifikasi usaha</small></div>
+      <b style="font-size:12px">Pertimbangan singkat</b>
+      <div class="checkline"><span class="check">✓</span> Jenis produk berupa makanan dan minuman</div>
+      <div class="checkline"><span class="check">✓</span> Bidang usaha bergerak pada pangan</div>
+      <div class="checkline"><span class="check">✓</span> Kegiatan utama mengolah dan menjual makanan</div>
+    </div>
+  </section>
+  <section class="section section-white" id="cara-kerja">
+    <div class="container">
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon">⌕</div><h3>Klasifikasi Otomatis</h3><p>Kategori UMKM ditentukan berdasarkan karakteristik usaha yang dimasukkan.</p></article>
+        <article class="feature-card"><div class="feature-icon">▥</div><h3>Penjelasan Hasil</h3><p>Alasan keputusan dapat dipahami melalui ringkasan karakteristik usaha.</p></article>
+        <article class="feature-card"><div class="feature-icon">▣</div><h3>Riwayat Klasifikasi</h3><p>Hasil klasifikasi tersimpan dan dapat ditinjau kembali.</p></article>
+      </div>
+      <h2 class="section-title" id="kategori">Lima kategori UMKM</h2>
+      <p class="section-desc">Klasifikasi dibatasi pada lima kategori agar pengumpulan data dan pengujian lebih terarah.</p>
+      <div class="category-grid">
+        <article class="category-card"><span class="pill">Kuliner</span><p>Usaha makanan dan minuman</p></article>
+        <article class="category-card"><span class="pill blue">Perdagangan</span><p>Usaha jual beli barang</p></article>
+        <article class="category-card"><span class="pill purple">Kerajinan</span><p>Usaha pembuatan produk kerajinan</p></article>
+        <article class="category-card"><span class="pill teal">Jasa</span><p>Usaha yang menawarkan layanan</p></article>
+        <article class="category-card"><span class="pill rose">Produksi</span><p>Usaha yang menghasilkan barang</p></article>
+      </div>
+      <div class="cta">
+        <div><h3>Siap mengenali kategori usahamu?</h3><p>Masuk, isi karakteristik usaha dan lihat kategorinya.</p></div>
+        <a href="pages/register.html" class="btn btn-gold">Mulai Klasifikasi →</a>
+      </div>
+      <footer class="footer">
+  <span><b class="brand"><span class="brand-mark">K</span> KlasUMKM</b></span>
+  <span>Klasifikasi usaha dan kategori UMKM</span>
+</footer>
+    </div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,47 @@
+/* =====================================================
+   14. TABEL DATA DAN PENCARIAN
+   ===================================================== */
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+    min-width: 650px;
+}
+
+.data-table th {
+    text-align: left;
+    color: #84928c;
+    background: #f7f9f6;
+    padding: 12px 10px;
+    font-weight: 700;
+}
+
+.data-table td {
+    padding: 13px 10px;
+    border-bottom: 1px solid #edf1ed;
+}
+
+/* Agar tabel bisa digeser */
+
+.table-wrap {
+    overflow: auto;
+}
+
+/* Baris pencarian dan filter */
+
+.search-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.search-row input,
+.search-row select {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 10px 12px;
+    background: #fff;
+    font-size: 11px;
+}

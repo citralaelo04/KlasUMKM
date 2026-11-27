@@ -1,0 +1,85 @@
+/* =====================================================
+   3. NAVIGASI DAN TOMBOL
+   ===================================================== */
+
+.topbar {
+    height: 76px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 max(calc((100vw - 1180px) / 2), 5.5%);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    border-bottom: 1px solid #edf0eb;
+}
+
+.navlinks {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+    color: #52645f;
+    font-size: 13px;
+}
+
+.navlinks a:hover {
+    color: var(--green);
+}
+
+/* Pengaturan umum tombol */
+
+.btn {
+    border: 0;
+    border-radius: 9px;
+    padding: 12px 18px;
+    font-weight: 700;
+    font-size: 13px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: .2s;
+}
+
+/* Tombol utama */
+
+.btn-primary {
+    background: var(--green);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #043d34;
+    transform: translateY(-1px);
+}
+
+/* Tombol garis luar */
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #a9c2b9;
+    color: var(--green);
+}
+
+/* Tombol putih */
+
+.btn-light {
+    background: #fff;
+    color: var(--green);
+    border: 1px solid var(--line);
+}
+
+/* Tombol warna emas */
+
+.btn-gold {
+    background: var(--gold);
+    color: #3b3015;
+}
+
+/* Tombol ukuran kecil */
+
+.btn-sm {
+    padding: 9px 13px;
+    font-size: 12px;
+}

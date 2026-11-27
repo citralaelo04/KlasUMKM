@@ -1,0 +1,37 @@
+/* =====================================================
+   6. BAGIAN AJAKAN DAN FOOTER
+   ===================================================== */
+
+.cta {
+    background: var(--green);
+    color: #fff;
+    border-radius: 18px;
+    padding: 28px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 75px 0 48px;
+}
+
+.cta h3 {
+    font: 600 20px Manrope;
+    margin: 0 0 6px;
+}
+
+.cta p {
+    color: #c5ddd5;
+    margin: 0;
+    font-size: 12px;
+}
+
+/* Bagian bawah website */
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 0;
+    color: #8b9994;
+    font-size: 11px;
+    border-top: 1px solid var(--line);
+}

@@ -1,0 +1,33 @@
+/* =====================================================
+   16. PESAN KOSONG DAN NOTIFIKASI
+   ===================================================== */
+
+.empty {
+    padding: 35px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* Notifikasi */
+
+.toast {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    background: #173f36;
+    color: white;
+    padding: 13px 18px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    opacity: 0;
+    transform: translateY(12px);
+    transition: .25s;
+    z-index: 99;
+    font-size: 12px;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}

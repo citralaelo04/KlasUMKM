@@ -1,0 +1,74 @@
+/* =====================================================
+   8. FORM INPUT DAN KOLOM DATA
+   ===================================================== */
+
+.field {
+    margin-bottom: 16px;
+}
+
+.field label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    border: 1px solid #dce5df;
+    background: #fff;
+    border-radius: 9px;
+    padding: 13px 14px;
+    outline: none;
+    color: var(--ink);
+    transition: .2s;
+}
+
+/* Efek ketika input dipilih */
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    border-color: var(--green2);
+    box-shadow: 0 0 0 3px #dff1eb;
+}
+
+/* Dua kolom input */
+
+.field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+}
+
+/* Tombol pada form login */
+
+.auth-form .btn {
+    width: 100%;
+    margin-top: 7px;
+}
+
+.auth-switch {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    margin: 17px 0;
+}
+
+.auth-switch a {
+    color: var(--green);
+    font-weight: 800;
+}
+
+.back-home {
+    display: block;
+    text-align: center;
+    margin-top: 13px;
+    padding: 12px;
+    border: 1px solid #b7ccc4;
+    border-radius: 9px;
+    color: var(--green);
+    font-weight: 700;
+}

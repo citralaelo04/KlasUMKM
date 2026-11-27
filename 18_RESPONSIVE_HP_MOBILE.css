@@ -1,0 +1,179 @@
+/* =====================================================
+   18. RESPONSIVE HP / MOBILE
+   Tampilan layar maksimal 650px
+   ===================================================== */
+
+@media (max-width: 650px) {
+
+    /* Navigasi */
+
+    .topbar {
+        height: 64px;
+        padding: 0 5%;
+    }
+
+    .navlinks {
+        gap: 10px;
+    }
+
+    .navlinks a:not(.btn) {
+        display: none;
+    }
+
+    /* Beranda */
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 55px 0;
+    }
+
+    .hero-panel {
+        transform: none;
+    }
+
+    /* Fitur dan kategori */
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cta {
+        padding: 22px;
+        gap: 18px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    /* Login dan register */
+
+    .auth-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-aside {
+        padding: 35px 8%;
+    }
+
+    .auth-aside h1 {
+        font-size: 34px;
+    }
+
+    .auth-aside .illustration {
+        font-size: 55px;
+        margin: 12px 0;
+    }
+
+    .auth-main {
+        padding: 40px 7%;
+    }
+
+    /* Dashboard */
+
+    .app-shell {
+        display: block;
+    }
+
+    .sidebar {
+        position: relative;
+        height: auto;
+        min-height: 0;
+        padding: 12px;
+        display: block;
+    }
+
+    .sidebar .brand {
+        padding: 5px 10px 12px;
+    }
+
+    .sidebar nav {
+        display: flex;
+        overflow: auto;
+        gap: 5px;
+    }
+
+    .side-label,
+    .side-bottom,
+    .user-mini {
+        display: none;
+    }
+
+    .side-link {
+        white-space: nowrap;
+        margin: 0;
+        padding: 10px;
+    }
+
+    .main-area {
+        padding: 0 14px 25px;
+    }
+
+    .app-top {
+        height: 68px;
+    }
+
+    .app-top h1 {
+        font-size: 19px;
+    }
+
+    .welcome {
+        padding: 22px;
+        gap: 12px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    /* Kartu statistik */
+
+    .stat-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* Hasil klasifikasi */
+
+    .result-top {
+        grid-template-columns: 1fr;
+    }
+
+    /* Form */
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid .full {
+        grid-column: auto;
+    }
+
+    .field-row {
+        grid-template-columns: 1fr;
+    }
+
+    /* Footer */
+
+    .footer {
+        gap: 12px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* Tampilan tautan Lupa Password */
+.forgot-link {
+    text-align: right;
+    margin: -8px 0 18px;
+}
+
+.forgot-link a {
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.forgot-link a:hover {
+    text-decoration: underline;
+}

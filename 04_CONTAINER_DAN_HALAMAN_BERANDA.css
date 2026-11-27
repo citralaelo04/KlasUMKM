@@ -1,0 +1,91 @@
+/* =====================================================
+   4. CONTAINER DAN HALAMAN BERANDA
+   ===================================================== */
+.container {
+    width: min(1180px, 89%);
+    margin: auto;
+}
+/* Bagian utama beranda */
+.hero {
+    min-height: 490px;
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: 55px;
+    padding: 72px 0;
+}
+.eyebrow {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--green2);
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+.hero h1 {
+    font: 600 clamp(38px, 5vw, 59px)/1.12 Manrope, sans-serif;
+    letter-spacing: -2.5px;
+    margin: 0 0 20px;
+    max-width: 570px;
+}
+.hero p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #75847f;
+    max-width: 540px;
+}
+.hero-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 27px;
+}
+/* Panel contoh hasil klasifikasi */
+.hero-panel {
+    background: #fff;
+    border: 1px solid #e9efea;
+    border-radius: 23px;
+    padding: 26px;
+    box-shadow: var(--shadow);
+    transform: rotate(1deg);
+}
+.panel-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+    color: var(--muted);
+    font-size: 11px;
+}
+.category-highlight {
+    background: #e2f2eb;
+    border-radius: 13px;
+    padding: 20px;
+    margin-bottom: 17px;
+}
+.category-highlight span {
+    font-size: 11px;
+    color: #648078;
+}
+.category-highlight h3 {
+    font: 700 25px Manrope;
+    margin: 5px 0;
+    color: var(--green);
+}
+.checkline {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 12px 0;
+    color: #667a73;
+    font-size: 12px;
+}
+.check {
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    background: var(--green);
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 11px;
+}

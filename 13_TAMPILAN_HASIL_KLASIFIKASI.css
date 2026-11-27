@@ -1,0 +1,27 @@
+/* =====================================================
+   13. TAMPILAN HASIL KLASIFIKASI
+   ===================================================== */
+
+.result-top {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.result-category {
+    background: #fff0d1;
+    border-radius: 14px;
+    padding: 22px;
+}
+
+.result-category h2 {
+    font: 800 28px Manrope;
+    color: #7d5916;
+    margin: 8px 0;
+}
+
+.result-category p {
+    font-size: 12px;
+    color: #806c48;
+    line-height: 1.6;
+}

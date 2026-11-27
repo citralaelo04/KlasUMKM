@@ -1,0 +1,54 @@
+/* =====================================================
+   12. KARTU KONTEN DAN FORM KLASIFIKASI
+   ===================================================== */
+
+.content-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    padding: 22px;
+    margin: 17px 0;
+    box-shadow: 0 5px 20px rgba(15, 55, 44, .025);
+}
+
+.card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.card-head h3 {
+    font: 700 15px Manrope;
+    margin: 0;
+}
+
+/* Susunan form klasifikasi */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 17px;
+}
+
+.form-grid .full {
+    grid-column: 1 / -1;
+}
+
+/* Kotak petunjuk penggunaan */
+
+.help-panel {
+    background: #e3f2ec;
+    border-radius: 13px;
+    padding: 18px;
+    margin-top: 17px;
+    color: #4e6e64;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.help-panel b {
+    display: block;
+    color: var(--green);
+    margin-bottom: 5px;
+}

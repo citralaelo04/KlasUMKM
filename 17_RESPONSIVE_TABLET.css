@@ -1,0 +1,27 @@
+/* =====================================================
+   17. RESPONSIVE TABLET
+   Tampilan layar maksimal 900px
+   ===================================================== */
+
+@media (max-width: 900px) {
+
+    .hero {
+        gap: 25px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .app-shell {
+        grid-template-columns: 205px 1fr;
+    }
+
+    .main-area {
+        padding: 0 20px 30px;
+    }
+
+    .navlinks {
+        gap: 15px;
+    }
+}

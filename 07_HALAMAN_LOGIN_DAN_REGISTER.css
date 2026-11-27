@@ -1,0 +1,92 @@
+/* =====================================================
+   7. HALAMAN LOGIN DAN REGISTER
+   ===================================================== */
+
+.auth-layout {
+    min-height: calc(100vh - 76px);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #fff;
+}
+
+/* Bagian samping halaman login */
+
+.auth-aside {
+    background: #e5f3ed;
+    padding: 9% 11%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.auth-aside.dark {
+    background: var(--green);
+    color: #fff;
+}
+
+.auth-aside h1 {
+    font: 600 clamp(34px, 4vw, 50px)/1.15 Manrope;
+    letter-spacing: -2px;
+    margin: 0 0 20px;
+}
+
+.auth-aside p {
+    line-height: 1.8;
+    color: #6c8179;
+    max-width: 420px;
+}
+
+.auth-aside.dark p {
+    color: #c0d9d0;
+}
+
+.illustration {
+    font-size: 90px;
+    margin: 30px 0 10px;
+}
+
+/* Kotak informasi login */
+
+.aside-note {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    color: var(--ink);
+    max-width: 390px;
+    box-shadow: var(--shadow);
+}
+
+.aside-note h4 {
+    margin: 0 0 8px;
+    font: 700 14px Manrope;
+}
+
+.aside-note p {
+    margin: 0;
+    font-size: 12px;
+}
+
+/* Bagian form login */
+
+.auth-main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 55px 7%;
+}
+
+.auth-form {
+    width: min(480px, 100%);
+}
+
+.auth-form h2 {
+    font: 600 29px Manrope;
+    letter-spacing: -1px;
+    margin: 0 0 8px;
+}
+
+.auth-form > p {
+    color: var(--muted);
+    font-size: 12px;
+    margin: 0 0 27px;
+}
